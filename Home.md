@@ -5,7 +5,7 @@ This repo is intended for developers of [vg giraffe](https://github.com/vgteam/v
 With this repo, you can run `vg giraffe` in batches with different sets of parameters and get statistics and graphs on the performance of each run. 
 
 ## If you've never used Snakemake:
-* [About Snakefiles and directory structure](https://en.wikipedia.org/wiki/Giraffe)
+* [[About Snakefiles]]
 ## Using the parameter search workflow:
 * [Generating parameter sets](https://en.wikipedia.org/wiki/Giraffe)
 * [Customizing the config](https://en.wikipedia.org/wiki/Giraffe)
