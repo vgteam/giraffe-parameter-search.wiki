@@ -23,8 +23,9 @@ rule vg_filter:
         "vg filter -t {threads} -T \"name;score;correctness;softclip_total;identity;mapping_quality;length\" {input.gam} > {output.tsv}" 
 
 ```
-### Wildcards are anonymous variables 
-This rule calls vg filter on a an input gam file, and generates an output tsv. 
+This rule calls vg filter on a an input gam file, and generates an output tsv. Note that the rule expects a gam file input named under a specific format, and the output tsv's file path uses the same bracketed variables ("wildcards"). The `shell` section of the rule (`run` when including Python code) is the action performed by the rule. 
+
+### Wildcards are anonymous variables  
 
 When the Snakefile is run, the `{wildcards}` will be replaced by whatever names are specified in the config file. For example, if you run an experiment where your config says `tech: hifi`, then all instances of `{tech}` will be replaced by `hifi`. For wildcards like `{param_set}`, where there is a list of different parameter sets, Snakemake will automatically create multiple instances of the rule, one for each parameter set.
 
