@@ -1,6 +1,3 @@
-
-
-# What is Snakemake?
 ### Snakefiles are made up of rules
 [Snakemake](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html) is a python package that lets you create workflows with standardized "rules", or functions that are called automatically when their output files are needed.
 
