@@ -1,3 +1,5 @@
+
+
 # What is Snakemake?
 ### Snakefiles are made up of rules
 [Snakemake](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html) is a python package that lets you create workflows with standardized "rules", or functions that are called automatically when their output files are needed.
@@ -34,3 +36,7 @@ When the Snakefile is run, the `{wildcards}` will be replaced by whatever names 
 Snakemake works backwards to generate its to-do list (the DAG), so it will start from a `rule all` whose output consists of the final output files. Snakemake will then look for the rules that generate those files, and if they are missing _their_ input files, Snakemake will look for yet another set of rules. 
 
 While the Snakefile rules have been written in order of execution, Snakemake reads the rules from the bottom up.
+
+## How to run it
+
+See the [[Step-by-step Guide]].
