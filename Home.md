@@ -7,8 +7,8 @@ With this repo, you can run `vg giraffe` in batches with different sets of param
 ## If you've never used Snakemake:
 * [[About Snakefiles]]
 ## Using the parameter search workflow:
-* [[Step By Step Guide]] (for new users)
-* [[Quickstart]]
+* [[Step By Step Guide]] (for brand new users)
+* [[Quickstart]] (for those familiar with `long-read-giraffe-experiments`)
 ## Tips and tricks:
 * [[Add Extra Stats or Plots]] (after finishing your run)
 * [[Custom Experiments]]
