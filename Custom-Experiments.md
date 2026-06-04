@@ -19,6 +19,12 @@
 There are preset experiments for mapping hifi and r10y2025 read sets of sizes 1k, 10k, 100k, and 1m.
 * `map_custom`: the name, called when running snakemake.
 * `reference`: (optional) include a custom reference path instead of using the built in `find_fastq` function.
-* `gbz_graph`: used for `vg giraffe`
-* `gbz_graph`: used for `vg giraffe`
+* `gbz_graph`: file path, used for `vg giraffe` command
+* `distance_index`: file path, used for `vg giraffe` command
+* `minimizer_index`: file path, used for `vg giraffe` command
+* `zipfile`: file path, used for `vg giraffe` command
+* `sample`: only used for record-keeping in filenames and manifest.
+* `tech`: used for determining amount of memory necessary for mapping in the `auto_mapping_memory` function, as well as `find_fastq`.
+* `subset`: same as `tech`.
+* `preset`: addded as the parameter preset flag when running `vg giraffe`.
 
