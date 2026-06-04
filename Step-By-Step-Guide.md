@@ -1,8 +1,8 @@
 ## 0. Environment setup
-
+wip
 
 ## 1. Generating parameter sets to test
-
+wip
 ## 2. Setting up the config
 
 > [!TIP]
