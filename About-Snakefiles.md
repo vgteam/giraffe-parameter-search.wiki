@@ -23,7 +23,7 @@ rule vg_filter:
         "vg filter -t {threads} -T \"name;score;correctness;softclip_total;identity;mapping_quality;length\" {input.gam} > {output.tsv}" 
 
 ```
-This rule calls vg filter on a an input gam file, and generates an output tsv. Note that the rule expects a gam file input named under a specific format, and the output tsv's file path uses the same bracketed variables ("wildcards"). The `shell` section of the rule (`run` when including Python code) is the action performed by the rule. 
+Note that the rule expects a gam file input named under a specific format, and the output tsv's file path uses the same bracketed variables ("wildcards"). The `shell` section of the rule (`run` when including Python code) is the action performed by the rule. 
 
 ### Wildcards are anonymous variables  
 
