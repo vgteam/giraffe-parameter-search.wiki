@@ -50,7 +50,7 @@ Do **NOT** change the reads_dir, params_file, or experiments unless you know wha
 * Use the `--keep-going` flag so any failed jobs or missing files are re-run/created. 
 
 > [!CAUTION] 
-> When working on a computer cluster, never run large jobs on the login node. For the Genomics Institute cluster, use `--executor slurm` to so that the resource allocations listed under each rule are used to create Slurm jobs.
+> Never run large jobs on the login node. Use `--executor slurm` to so that the resource allocations listed under each rule are used to create Slurm jobs.
 
 ```
 snakemake --configfile config.yaml --config experiment=map_hifi_10k --executor slurm --keep-going
