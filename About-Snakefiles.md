@@ -35,6 +35,6 @@ Snakemake works backwards to generate its to-do list (the DAG), so it will start
 
 While the Snakefile rules have been written in order of execution, Snakemake reads the rules from the bottom up.
 
-## How to run it
+## Running Snakemake in the workflow
 
 See the [[Step-by-step Guide]].
