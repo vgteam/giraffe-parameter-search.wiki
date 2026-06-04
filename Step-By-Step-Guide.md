@@ -30,7 +30,7 @@ This generates `count` parameter sets where each parameter is sampled randomly f
 > [!TIP]
 > For more information on config parameters and to set up a custom experiment, see [[Custom Experiments]].
 
-Once your parameter sets exist, Snakemake needs information on how to align them. The `config.yaml` file has two types of parameters used in the Snakefile: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). The name of the experiment being used is specified when running `snakemake`. Having preset experiments make it easy for new users to do parameter searching.
+Parameters related to read sets and results are specified in `config.yaml`, the configuration for the main Snakefile. This file has two types of parameters: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). The name of the experiment being used is specified when running `snakemake`. Having preset experiments make it easy for new users to do parameter searching.
 
 ### Global parameters to edit:
 * Where you want your output to be stored (`output`)
