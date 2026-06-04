@@ -1,6 +1,6 @@
 # What is Snakemake?
 ### Snakefiles are made up of rules
-Snakemake is a python package that lets you create workflows with standardized "rules", or functions that are called automatically when their output files are needed.
+[Snakemake](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html) is a python package that lets you create workflows with standardized "rules", or functions that are called automatically when their output files are needed.
 
 At this point, you should know that the workflow in this repo is used to get performance statistics for many different sets of vg giraffe parameters at once. Below is a basic example of a Snakemake rule, the `vg_filter` rule from the main Snakefile.
 
