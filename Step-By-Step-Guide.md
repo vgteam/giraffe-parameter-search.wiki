@@ -8,15 +8,29 @@ Make sure you have [a recent installation of vg](https://github.com/vgteam/vg#in
 
 ## 1. Generating parameter sets to test
 
+A list of all vg giraffe parameters and presets can be found [here](https://github.com/vgteam/vg/blob/master/src/subcommand/giraffe_main.cpp). Your parameters and how you want to sample them are specified in the `parameter_search_config` tsv. 
 
+This config file has columns for:
+* `#name`: exact parameter name
+* `type`: int or float, depending on how the parameter is described in vg giraffe code
+* `min_val` and `max_val`: the bounds that you want your values to fall within
+* `default`: the default value described in vg giraffe. This is useful if you want to run a benchmark with default values.
+* `sampling_strategy`: what type of distribution the values should be sampled from. See `parameter_search.py` for options.
+* `mean`: (this column is optional) specifies a mean when sampling from a normal-type distribution. `mean=default` if blank.
+
+Once your config is set up, you need to generate `hash_to_parameters.tsv`. This file stores the names, values, and hashes for each parameter set being used to align reads, and is referenced by the Snakefile. Do this by running:
+```
+python3 parameter_search.py --count 16 --benchmark-default
+```
+This generates `count` parameter sets where each parameter is sampled randomly from the distribution specified in the config.
 
 
 ## 2. Setting up the config
 
 > [!TIP]
-> For more information on parameters and to set up a custom experiment, see [[Custom Experiments]].
+> For more information on config parameters and to set up a custom experiment, see [[Custom Experiments]].
 
-The config.yaml file has two types of parameters: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). The name of the experiment being used is specified when running `snakemake`. Having preset experiments make it easy for new users to do parameter searching.
+Once your parameter sets exist, Snakemake needs information on how to align them. The `config.yaml` file has two types of parameters used in the Snakefile: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). The name of the experiment being used is specified when running `snakemake`. Having preset experiments make it easy for new users to do parameter searching.
 
 ### Global parameters to edit:
 * Where you want your output to be stored (`output`)
