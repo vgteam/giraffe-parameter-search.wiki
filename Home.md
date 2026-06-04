@@ -9,5 +9,5 @@ With this repo, you can run `vg giraffe` in batches with different sets of param
 ## Using the parameter search workflow:
 * [[Step By Step Guide]] 
 ## Tips and tricks:
-* [[Add Extra Stats or Plots]] (after finishing your run)
+* [[Add Extra Stats or Plots]]
 * [[Custom Experiments]]
