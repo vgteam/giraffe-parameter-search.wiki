@@ -29,6 +29,6 @@ There are preset experiments for mapping hifi and r10y2025 read sets of sizes 1k
 * `subset`: same as `tech`.
 * `preset`: addded as the parameter preset flag when running `vg giraffe`.
 
-### To add a custom experiment:
+## To add a custom experiment:
 Simply follow the formatting for the other named experiments and specify it with `--config experiment=my_experiment` when running snakemake.
 
