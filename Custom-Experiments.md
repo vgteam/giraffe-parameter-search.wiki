@@ -15,8 +15,7 @@
 * `desired_2d_graphs`: which statistics out of `included` should be used to make 2d scatter plots (stat vs parameter, automatically per parameter).
 * `desired_3d_graphs`: which statistics should be used to make 3d scatter plots (stat vs stat vs parameter, automatically per parameter). Please write these as lists with TWO stat name entries.
 
-**Experiments**
-
+### Experiments
 There are preset experiments for mapping hifi and r10y2025 read sets of sizes 1k, 10k, 100k, and 1m.
 
 * `map_custom`: the name, called when running snakemake.
