@@ -9,3 +9,5 @@ With this repo, you can run `vg giraffe` in batches with different sets of param
 ## Using the parameter search workflow:
 * [[Step By Step Guide]] (for new users)
 * [[Quickstart]]
+## Tips and tricks:
+* [[
