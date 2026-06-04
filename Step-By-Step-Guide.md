@@ -6,22 +6,32 @@
 ## 2. Setting up the config
 
 > [!TIP]
-> To set up a custom experiment, see [[Custom Experiments]].
+> For more information on parameters and to set up a custom experiment, see [[Custom Experiments]].
 
+The config.yaml file has two types of parameters: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). Experiments make it easy for new users to do parameter search, because they can be called by name when running Snakemake.
+
+### Global parameters to edit:
+* Where you want your output to be stored (`output`)
+* What statistics you want to track (`included_statistics, excluded_statistics`)
+* What kind of plots you want and what statistics to plot (`desired_2d_graphs, desired_3d_graphs`)
+* Read the comments in config.yaml for more information!
+
+Do **NOT** change the reads_dir, params_file, or experiments unless you know what you are doing.
 
 
 ## 3. Running snakemake
 
 
 * When running `snakemake` in the command line, the file named `Snakefile` will be selected by default.
-* Pass in the config with wildcard information with the `--configfile `flag.
+* Pass in the config with wildcard information with the `--configfile` flag.
+* Specify your experiment with the `--config experiment=` flag.
 * Use the `--keep-going` flag so any failed jobs or missing files are re-run/created. 
 
 > [!CAUTION] 
 > When working on a computer cluster, never run large jobs on the login node. For the Genomics Institute cluster, use `--executor slurm` to so that the resource allocations listed under each rule are used to create Slurm jobs.
 
 ```
-snakemake --configfile config.yaml --executor slurm --keep-going
+snakemake --configfile config.yaml --config experiment=map_hifi_10k --executor slurm --keep-going
 ```
 
 ## 4. Getting Results
