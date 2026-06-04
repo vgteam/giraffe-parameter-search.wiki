@@ -1,5 +1,5 @@
 >[!NOTE]
->This guide assumes you have the output from your previous run in the config output directory. 
+>This guide assumes you have the output from your previous run in the `config.yaml` output directory. 
 
 ## Creating extra plots
 This is relatively simple. Update `config.yaml` to include the plots you want and re-run snakemake:
