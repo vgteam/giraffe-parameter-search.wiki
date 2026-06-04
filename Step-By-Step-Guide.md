@@ -8,7 +8,7 @@ wip
 > [!TIP]
 > For more information on parameters and to set up a custom experiment, see [[Custom Experiments]].
 
-The config.yaml file has two types of parameters: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). Experiments make it easy for new users to do parameter search, because they can be called by name when running Snakemake.
+The config.yaml file has two types of parameters: global and experiment-specific. Experiment-specific parameters are indented under experiment names, like `map_hifi_1k`. The experiments are essentially presets of parameters that are **unlikely to change**, sorted based on `tech` (whether the reads are from PacBio HiFi or Oxford Nanopore R10) and `subset` (read set size). The name of the experiment being used is specified when running `snakemake`. Having preset experiments make it easy for new users to do parameter searching.
 
 ### Global parameters to edit:
 * Where you want your output to be stored (`output`)
