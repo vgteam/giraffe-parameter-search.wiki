@@ -1,8 +1,16 @@
 ## 0. Environment setup
-wip
+
+Clone this repo into your directory with:
+```
+git clone https://github.com/vgteam/giraffe-parameter-search
+```
+Make sure you have [a recent installation of vg](https://github.com/vgteam/vg#installation) and the dependencies listed in the README.
 
 ## 1. Generating parameter sets to test
-wip
+
+
+
+
 ## 2. Setting up the config
 
 > [!TIP]
